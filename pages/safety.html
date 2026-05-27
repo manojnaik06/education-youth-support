@@ -1,0 +1,107 @@
+<html>
+<head>
+    <title>Safety Topics - Step 5</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/form.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">Education & Youth Support</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Dashboard</a></li>
+                <li><a href="volunteers.html">Volunteers</a></li>
+                <li><a href="sessions.html">Sessions</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Header -->
+            <section class="page-header">
+                <h1>Step 5: Safety Topics</h1>
+                <p>Create and manage safety discussion topics</p>
+            </section>
+
+            <!-- Add Topic Form -->
+            <section class="form-section">
+                <h2>Create Safety Topic</h2>
+                <form id="safetyForm" class="form-grid">
+                    <div class="form-group">
+                        <label for="topicTitle">Topic Title *</label>
+                        <input type="text" id="topicTitle" name="title" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topicCategory">Category *</label>
+                        <select id="topicCategory" name="category" required>
+                            <option value="">Select Category</option>
+                            <option value="cyber_safety">Cyber Safety</option>
+                            <option value="physical_safety">Physical Safety</option>
+                            <option value="emotional_wellbeing">Emotional Wellbeing</option>
+                            <option value="health_hygiene">Health & Hygiene</option>
+                            <option value="substance_abuse">Substance Abuse Prevention</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topicTargetAge">Target Age Group *</label>
+                        <input type="text" id="topicTargetAge" name="target_age" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topicDifficulty">Difficulty Level</label>
+                        <select id="topicDifficulty" name="difficulty">
+                            <option value="">Select Level</option>
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="topicContent">Topic Content *</label>
+                        <textarea id="topicContent" name="content" required></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="topicResources">Resources/References</label>
+                        <textarea id="topicResources" name="resources"></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <button type="submit" class="btn btn-success">Create Topic</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Topics List -->
+            <section class="list-section">
+                <h2>Safety Topics</h2>
+                <div id="topicsList" class="topics-grid">
+                    <p class="no-data">No safety topics created yet.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Education & Youth Support Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/safety.js"></script>
+</body>
+</html>

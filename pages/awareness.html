@@ -1,0 +1,111 @@
+<html>
+<head>
+    <title>Awareness Campaign - Step 6</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/form.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">Education & Youth Support</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Dashboard</a></li>
+                <li><a href="volunteers.html">Volunteers</a></li>
+                <li><a href="sessions.html">Sessions</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Header -->
+            <section class="page-header">
+                <h1>Step 6: Awareness Campaign</h1>
+                <p>Conduct and track awareness campaigns in schools/public</p>
+            </section>
+
+            <!-- Add Campaign Form -->
+            <section class="form-section">
+                <h2>Create Awareness Campaign</h2>
+                <form id="awarenessForm" class="form-grid">
+                    <div class="form-group">
+                        <label for="campTitle">Campaign Title *</label>
+                        <input type="text" id="campTitle" name="title" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="campType">Campaign Type *</label>
+                        <select id="campType" name="type" required>
+                            <option value="">Select Type</option>
+                            <option value="seminar">Seminar</option>
+                            <option value="workshop">Workshop</option>
+                            <option value="awareness_session">Awareness Session</option>
+                            <option value="poster_campaign">Poster Campaign</option>
+                            <option value="social_media">Social Media Campaign</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="campDate">Date *</label>
+                        <input type="date" id="campDate" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="campLocation">Location/Venue *</label>
+                        <input type="text" id="campLocation" name="location" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="campReach">Expected Reach (People) *</label>
+                        <input type="number" id="campReach" name="reach" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="campTopic">Topic/Theme</label>
+                        <input type="text" id="campTopic" name="topic">
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="campObjective">Campaign Objective *</label>
+                        <textarea id="campObjective" name="objective" required></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="campDescription">Campaign Description</label>
+                        <textarea id="campDescription" name="description"></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <button type="submit" class="btn btn-success">Create Campaign</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Campaigns List -->
+            <section class="list-section">
+                <h2>Awareness Campaigns</h2>
+                <div id="campaignsList" class="table-responsive">
+                    <p class="no-data">No campaigns created yet.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Education & Youth Support Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/awareness.js"></script>
+</body>
+</html>

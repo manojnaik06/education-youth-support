@@ -1,0 +1,151 @@
+<html>
+<head>
+    <title>Education & Youth Support - Project Management</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">Education & Youth Support</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" class="active">Dashboard</a></li>
+                <li><a href="pages/volunteers.html">Volunteers</a></li>
+                <li><a href="pages/sessions.html">Sessions</a></li>
+                <li><a href="pages/reports.html">Reports</a></li>
+                <li><a href="pages/profile.html">Profile</a></li>
+                <li><a href="#" onclick="logout()" class="logout-btn">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Header Section -->
+            <section class="header-section">
+                <div class="header-background">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop" alt="Education Background">
+                </div>
+                <div class="header-content">
+                    <h1>Welcome to Education & Youth Support</h1>
+                    <p>A comprehensive project management system for community education initiatives</p>
+                </div>
+            </section>
+
+            <!-- Step-by-Step Process Overview -->
+            <section class="process-overview">
+                <h2>Project Process Steps</h2>
+                <div class="steps-container">
+                    <div class="step-card">
+                        <div class="step-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=200&fit=crop" alt="Volunteers">
+                        </div>
+                        <div class="step-number">1</div>
+                        <h3>Identify Volunteers</h3>
+                        <p>Identify volunteers for schools/NGOs in surrounding areas</p>
+                        <a href="pages/volunteers.html" class="btn-small">Manage</a>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=200&fit=crop" alt="Permissions">
+                        </div>
+                        <div class="step-number">2</div>
+                        <h3>Get Permissions</h3>
+                        <p>Discuss with authorities and take permission</p>
+                        <a href="pages/permissions.html" class="btn-small">Track</a>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=200&fit=crop" alt="Sessions">
+                        </div>
+                        <div class="step-number">3</div>
+                        <h3>Schedule Sessions</h3>
+                        <p>Fix the project schedule</p>
+                        <a href="pages/sessions.html" class="btn-small">Schedule</a>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=200&fit=crop" alt="Feedback">
+                        </div>
+                        <div class="step-number">4</div>
+                        <h3>Conduct Sessions</h3>
+                        <p>Conduct sessions and take detailed feedback</p>
+                        <a href="pages/feedback.html" class="btn-small">Record</a>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=200&fit=crop" alt="Safety">
+                        </div>
+                        <div class="step-number">5</div>
+                        <h3>Safety Topics</h3>
+                        <p>Create a safety topic for discussions</p>
+                        <a href="pages/safety.html" class="btn-small">Create</a>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=200&fit=crop" alt="Awareness">
+                        </div>
+                        <div class="step-number">6</div>
+                        <h3>Awareness Campaign</h3>
+                        <p>Conduct awareness in public/schools</p>
+                        <a href="pages/awareness.html" class="btn-small">Campaign</a>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=200&fit=crop" alt="Reports">
+                        </div>
+                        <div class="step-number">7</div>
+                        <h3>Document & Report</h3>
+                        <p>Take photos and write a report</p>
+                        <a href="pages/reports.html" class="btn-small">Report</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Stats -->
+            <section class="stats-section">
+                <h2>Quick Overview</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Active Volunteers</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Scheduled Sessions</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Schools/NGOs</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Reports Generated</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Education & Youth Support Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>

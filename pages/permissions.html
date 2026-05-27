@@ -1,0 +1,105 @@
+<html>
+<head>
+    <title>Permissions Management - Step 2</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/form.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">Education & Youth Support</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Dashboard</a></li>
+                <li><a href="volunteers.html">Volunteers</a></li>
+                <li><a href="sessions.html">Sessions</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Header -->
+            <section class="page-header">
+                <h1>Step 2: Get Permissions</h1>
+                <p>Discuss with authorities and track permission approvals</p>
+            </section>
+
+            <!-- Add Permission Request Form -->
+            <section class="form-section">
+                <h2>Submit Permission Request</h2>
+                <form id="permissionForm" class="form-grid">
+                    <div class="form-group">
+                        <label for="permSchoolName">School/NGO Name *</label>
+                        <input type="text" id="permSchoolName" name="school_name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="permContactPerson">Contact Person *</label>
+                        <input type="text" id="permContactPerson" name="contact_person" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="permContactEmail">Contact Email *</label>
+                        <input type="email" id="permContactEmail" name="contact_email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="permContactPhone">Contact Phone *</label>
+                        <input type="text" id="permContactPhone" name="contact_phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="permDate">Permission Request Date *</label>
+                        <input type="date" id="permDate" name="request_date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="permStatus">Status *</label>
+                        <select id="permStatus" name="status" required>
+                            <option value="">Select Status</option>
+                            <option value="pending">Pending</option>
+                            <option value="approved">Approved</option>
+                            <option value="rejected">Rejected</option>
+                            <option value="in_discussion">In Discussion</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="permDetails">Details/Notes</label>
+                        <textarea id="permDetails" name="details"></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <button type="submit" class="btn btn-success">Submit Permission Request</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Permissions List -->
+            <section class="list-section">
+                <h2>Permission Requests</h2>
+                <div id="permissionsList" class="table-responsive">
+                    <p class="no-data">No permission requests yet.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Education & Youth Support Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/permissions.js"></script>
+</body>
+</html>

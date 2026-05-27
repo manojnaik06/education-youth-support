@@ -1,0 +1,104 @@
+<html>
+<head>
+    <title>Feedback Management - Step 4</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/form.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">Education & Youth Support</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Dashboard</a></li>
+                <li><a href="volunteers.html">Volunteers</a></li>
+                <li><a href="sessions.html">Sessions</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Header -->
+            <section class="page-header">
+                <h1>Step 4: Collect Feedback</h1>
+                <p>Record detailed feedback from sessions</p>
+            </section>
+
+            <!-- Feedback Form -->
+            <section class="form-section">
+                <h2>Submit Session Feedback</h2>
+                <form id="feedbackForm" class="form-grid">
+                    <div class="form-group">
+                        <label for="feedbackSession">Session Title *</label>
+                        <input type="text" id="feedbackSession" name="session" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="feedbackDate">Date *</label>
+                        <input type="date" id="feedbackDate" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="feedbackAttendance">Number of Attendees *</label>
+                        <input type="number" id="feedbackAttendance" name="attendance" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="feedbackVenue">Venue</label>
+                        <input type="text" id="feedbackVenue" name="venue">
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="feedbackDescription">Session Description *</label>
+                        <textarea id="feedbackDescription" name="description" required></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="feedbackOutcome">Key Outcomes/Learnings *</label>
+                        <textarea id="feedbackOutcome" name="outcome" required></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="feedbackChallenges">Challenges Faced</label>
+                        <textarea id="feedbackChallenges" name="challenges"></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="feedbackRecommendations">Recommendations for Next Session</label>
+                        <textarea id="feedbackRecommendations" name="recommendations"></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <button type="submit" class="btn btn-success">Submit Feedback</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Feedback List -->
+            <section class="list-section">
+                <h2>Session Feedback Records</h2>
+                <div id="feedbackList" class="table-responsive">
+                    <p class="no-data">No feedback records yet.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Education & Youth Support Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/feedback.js"></script>
+</body>
+</html>

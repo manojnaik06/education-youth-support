@@ -1,0 +1,115 @@
+<html>
+<head>
+    <title>Sessions Management - Step 3</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/form.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">Education & Youth Support</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Dashboard</a></li>
+                <li><a href="volunteers.html">Volunteers</a></li>
+                <li><a href="sessions.html" class="active">Sessions</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Header -->
+            <section class="page-header">
+                <h1>Step 3: Schedule Sessions</h1>
+                <p>Organize and manage study sessions</p>
+            </section>
+
+            <!-- Add Session Form -->
+            <section class="form-section">
+                <h2>Schedule New Session</h2>
+                <form id="sessionForm" class="form-grid">
+                    <div class="form-group">
+                        <label for="sessionTitle">Session Title *</label>
+                        <input type="text" id="sessionTitle" name="title" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sessionType">Session Type *</label>
+                        <select id="sessionType" name="type" required>
+                            <option value="">Select Type</option>
+                            <option value="study">Study Session</option>
+                            <option value="mock_test">Mock Test</option>
+                            <option value="personal_dev">Personal Development</option>
+                            <option value="reading">Reading Session</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sessionDate">Date *</label>
+                        <input type="date" id="sessionDate" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sessionTime">Time *</label>
+                        <input type="time" id="sessionTime" name="time" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sessionDuration">Duration (minutes) *</label>
+                        <input type="number" id="sessionDuration" name="duration" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sessionVenue">Venue/Location *</label>
+                        <input type="text" id="sessionVenue" name="venue" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sessionVolunteer">Volunteer Assigned</label>
+                        <input type="text" id="sessionVolunteer" name="volunteer">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sessionCapacity">Expected Participants</label>
+                        <input type="number" id="sessionCapacity" name="capacity">
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="sessionDescription">Description</label>
+                        <textarea id="sessionDescription" name="description"></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <button type="submit" class="btn btn-success">Schedule Session</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Sessions List -->
+            <section class="list-section">
+                <h2>Scheduled Sessions</h2>
+                <div id="sessionsList" class="table-responsive">
+                    <p class="no-data">No sessions scheduled yet.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Education & Youth Support Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/sessions.js"></script>
+</body>
+</html>

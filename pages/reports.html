@@ -1,0 +1,120 @@
+<html>
+<head>
+    <title>Reports & Documentation - Step 7</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/form.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">Education & Youth Support</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Dashboard</a></li>
+                <li><a href="volunteers.html">Volunteers</a></li>
+                <li><a href="sessions.html">Sessions</a></li>
+                <li><a href="reports.html" class="active">Reports</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Header -->
+            <section class="page-header">
+                <h1>Step 7: Documentation & Reports</h1>
+                <p>Create comprehensive project reports with photos and documentation</p>
+            </section>
+
+            <!-- Generate Report Form -->
+            <section class="form-section">
+                <h2>Create Project Report</h2>
+                <form id="reportForm" class="form-grid">
+                    <div class="form-group">
+                        <label for="reportTitle">Report Title *</label>
+                        <input type="text" id="reportTitle" name="title" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reportDate">Report Date *</label>
+                        <input type="date" id="reportDate" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reportPeriod">Reporting Period *</label>
+                        <select id="reportPeriod" name="period" required>
+                            <option value="">Select Period</option>
+                            <option value="weekly">Weekly</option>
+                            <option value="monthly">Monthly</option>
+                            <option value="quarterly">Quarterly</option>
+                            <option value="annual">Annual</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reportAuthor">Report Author</label>
+                        <input type="text" id="reportAuthor" name="author">
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="reportExecutiveSummary">Executive Summary *</label>
+                        <textarea id="reportExecutiveSummary" name="summary" required></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="reportActivities">Activities Conducted *</label>
+                        <textarea id="reportActivities" name="activities" required></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="reportImpact">Impact & Outcomes *</label>
+                        <textarea id="reportImpact" name="impact" required></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="reportChallenges">Challenges & Solutions</label>
+                        <textarea id="reportChallenges" name="challenges"></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="reportPhotos">Upload Photos (File Path)</label>
+                        <input type="text" id="reportPhotos" name="photos" placeholder="Enter photo file paths separated by commas">
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="reportRecommendations">Recommendations for Future</label>
+                        <textarea id="reportRecommendations" name="recommendations"></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <button type="submit" class="btn btn-success">Generate Report</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Reports List -->
+            <section class="list-section">
+                <h2>Generated Reports</h2>
+                <div id="reportsList" class="table-responsive">
+                    <p class="no-data">No reports generated yet.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Education & Youth Support Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/reports.js"></script>
+</body>
+</html>

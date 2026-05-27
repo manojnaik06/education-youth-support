@@ -1,0 +1,81 @@
+/* Topic Cards Grid */
+.topics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.topic-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    border-top: 4px solid var(--secondary-color);
+}
+
+.topic-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.topic-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 1rem;
+}
+
+.topic-header h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: var(--primary-color);
+    flex: 1;
+}
+
+.category-badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background-color: var(--secondary-color);
+    color: var(--white);
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+    margin-left: 0.5rem;
+}
+
+.topic-body {
+    flex: 1;
+    margin-bottom: 1rem;
+    color: var(--text-light);
+}
+
+.topic-body p {
+    margin: 0.5rem 0;
+    font-size: 0.9rem;
+}
+
+.topic-excerpt {
+    font-style: italic;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--light-bg);
+}
+
+.topic-footer {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.topic-footer .btn-view,
+.topic-footer .btn-edit,
+.topic-footer .btn-delete {
+    flex: 1;
+    padding: 0.4rem;
+    font-size: 0.8rem;
+    text-align: center;
+}

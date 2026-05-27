@@ -1,0 +1,139 @@
+<html>
+<head>
+    <title>User Profile</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/form.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">Education & Youth Support</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Dashboard</a></li>
+                <li><a href="volunteers.html">Volunteers</a></li>
+                <li><a href="sessions.html">Sessions</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="profile.html" class="active">Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Header -->
+            <section class="page-header">
+                <h1>User Profile</h1>
+                <p>Manage your project administrator profile</p>
+            </section>
+
+            <!-- Profile Information Form -->
+            <section class="form-section profile-section">
+                <h2>Profile Information</h2>
+                <form id="profileForm" class="form-grid">
+                    <div class="form-group">
+                        <label for="profileName">Full Name *</label>
+                        <input type="text" id="profileName" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="profileEmail">Email *</label>
+                        <input type="email" id="profileEmail" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="profilePhone">Phone Number</label>
+                        <input type="text" id="profilePhone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="profileRole">Role/Position *</label>
+                        <input type="text" id="profileRole" name="role" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="profileOrganization">Organization</label>
+                        <input type="text" id="profileOrganization" name="organization">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="profileLocation">Location/City</label>
+                        <input type="text" id="profileLocation" name="location">
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="profileBio">Bio/About</label>
+                        <textarea id="profileBio" name="bio"></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <button type="submit" class="btn btn-success">Update Profile</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Project Statistics -->
+            <section class="stats-section">
+                <h2>Project Statistics</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" id="totalVolunteers">0</div>
+                        <div class="stat-label">Total Volunteers</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="totalSessions">0</div>
+                        <div class="stat-label">Sessions Conducted</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="totalPermissions">0</div>
+                        <div class="stat-label">Permissions Approved</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="totalReports">0</div>
+                        <div class="stat-label">Reports Generated</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Password Change -->
+            <section class="form-section">
+                <h2>Change Password</h2>
+                <form id="passwordForm" class="form-grid">
+                    <div class="form-group">
+                        <label for="currentPassword">Current Password *</label>
+                        <input type="password" id="currentPassword" name="current" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="newPassword">New Password *</label>
+                        <input type="password" id="newPassword" name="new" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password *</label>
+                        <input type="password" id="confirmPassword" name="confirm" required>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <button type="submit" class="btn btn-warning">Change Password</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Education & Youth Support Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/profile.js"></script>
+</body>
+</html>

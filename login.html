@@ -1,0 +1,54 @@
+<html>
+<head>
+    <title>Login - Education & Youth Support</title>
+    <link rel="stylesheet" href="assets/css/auth.css">
+</head>
+<body class="auth-body">
+    <div class="auth-container">
+        <div class="auth-card login-card">
+            <!-- Left Side - Image -->
+            <div class="auth-image">
+                <img src="https://images.unsplash.com/photo-1522202176988-08b0a98b6047?w=500&h=500&fit=crop" alt="Education">
+                <div class="auth-overlay">
+                    <h2>Welcome Back!</h2>
+                    <p>Continue your Education & Youth Support journey</p>
+                </div>
+            </div>
+
+            <!-- Right Side - Form -->
+            <div class="auth-form-section">
+                <div class="auth-header">
+                    <h1>Login</h1>
+                    <p>Sign in to your account</p>
+                </div>
+
+                <form id="loginForm" class="auth-form">
+                    <div class="form-group">
+                        <label for="loginEmail">Email Address *</label>
+                        <input type="email" id="loginEmail" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Password *</label>
+                        <input type="password" id="loginPassword" name="password" required>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="rememberMe" name="remember">
+                        <label for="rememberMe">Remember me</label>
+                    </div>
+
+                    <button type="submit" class="btn-login">Login</button>
+                </form>
+
+                <div class="auth-footer">
+                    <p>Don't have an account? <a href="signup.html">Sign up here</a></p>
+                    <p><a href="#">Forgot password?</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>

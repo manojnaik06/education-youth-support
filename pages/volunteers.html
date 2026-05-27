@@ -1,0 +1,104 @@
+<html>
+<head>
+    <title>Volunteers Management - Step 1</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/form.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">Education & Youth Support</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Dashboard</a></li>
+                <li><a href="volunteers.html" class="active">Volunteers</a></li>
+                <li><a href="sessions.html">Sessions</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Header -->
+            <section class="page-header">
+                <h1>Step 1: Identify Volunteers</h1>
+                <p>Manage volunteers for schools/NGOs in surrounding areas</p>
+            </section>
+
+            <!-- Add Volunteer Form -->
+            <section class="form-section">
+                <h2>Register New Volunteer</h2>
+                <form id="volunteerForm" class="form-grid">
+                    <div class="form-group">
+                        <label for="volunteerName">Full Name *</label>
+                        <input type="text" id="volunteerName" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="volunteerEmail">Email *</label>
+                        <input type="email" id="volunteerEmail" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="volunteerPhone">Phone Number *</label>
+                        <input type="text" id="volunteerPhone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="volunteerSkills">Skills/Expertise *</label>
+                        <textarea id="volunteerSkills" name="skills" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="volunteerSchool">Assigned School/NGO</label>
+                        <input type="text" id="volunteerSchool" name="school">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="volunteerStatus">Status *</label>
+                        <select id="volunteerStatus" name="status" required>
+                            <option value="">Select Status</option>
+                            <option value="active">Active</option>
+                            <option value="inactive">Inactive</option>
+                            <option value="pending">Pending Approval</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <label for="volunteerNotes">Additional Notes</label>
+                        <textarea id="volunteerNotes" name="notes"></textarea>
+                    </div>
+
+                    <div class="form-group form-full">
+                        <button type="submit" class="btn btn-success">Register Volunteer</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Volunteers List -->
+            <section class="list-section">
+                <h2>Registered Volunteers</h2>
+                <div id="volunteersList" class="table-responsive">
+                    <p class="no-data">No volunteers registered yet. Add one above!</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Education & Youth Support Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/volunteers.js"></script>
+</body>
+</html>
